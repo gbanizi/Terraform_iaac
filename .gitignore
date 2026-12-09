@@ -2,8 +2,6 @@
 !.gitignore
 !01-tf-ec2/
 !01-tf-ec2/**
-!02-tf-ec2webserver/
-!02-tf-ec2webserver/**
 
 # Exclude Terraform caches, state files, and secrets inside those folders
 **/.terraform/

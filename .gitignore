@@ -11,3 +11,9 @@
 **/*.pem
 **/*cred*.txt
 **/.env
+!Amazon-EC2/
+!Amazon-EC2/**
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars

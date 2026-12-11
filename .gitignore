@@ -19,3 +19,9 @@
 *.tfstate.*
 *.tfvars
 .terraform/
+
+# Terraform local cache & state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
